@@ -71,6 +71,20 @@ audio {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   grid-column-gap: 24px;
 }
+.project-section {
+  grid-column: span 12;
+  margin-bottom: 24px;
+}
+.section-title {
+  grid-column: span 12;
+  margin: 0 0 16px;
+  color: white;
+}
+.project-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-column-gap: 24px;
+}
 h2 {
   background-color: blue;
   text-align: center;
@@ -178,7 +192,8 @@ footer a:hover {
   #row1,
   #row2,
   #row3,
-  #row4 {
+  #row4,
+  .project-row {
     grid-template-columns: minmax(0, 1fr);
   }
 }
